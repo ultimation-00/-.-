@@ -13,34 +13,33 @@
 
 <details>
 <summary>
-<img src="https://img.shields.io/badge/୨୧_BYI_♡-ebc1c2?style=for-the-badge&labelColor=bc1c2&color=EBC1C2" alt="BYI" />
+<img src="https://img.shields.io/badge/-ebc1c2?style=for-the-badge&labelColor=bc1c2&color=EBC1C2" alt="" />
 </summary>
 
 <br>
 
 <div align="center">
 
-<font color="#F6F1F3">୨୧ 𝒷𝑒𝒻𝑜𝓇𝑒 𝓎𝑜𝓊 𝒾𝓃𝓉𝑒𝓇𝒶𝒸𝓉 ୨୧</font>
+<font color="#F6F1F3"
 
 <br>
 
-♡ I'm really introverted, so I might not start conversations right away.
+
 
 <br>
 
-♡ I enjoy meeting new people slowly and getting to know them.
+
 
 <br>
 
-♡ I appreciate patience and kindness. I might seem a little nervous at first, but I'm friendly and enjoy connecting with others.
+
 
 <br>
 
-♡ I like relaxed and genuine conversations, sharing ideas, being creative, or quietly hanging out without pressure.
+
 
 <br>
 
-♡ Please be patient with me and let conversations develop naturally.
 
 </div>
 
