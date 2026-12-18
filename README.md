@@ -17,7 +17,7 @@
 
 <details>
 <summary>
-<img src="https://img.shields.io/badge/⋆🐾°-#836953style=for-the-badge&labelColor=#836953&color=#836953" alt="⋆🐾°" />
+<img src="https://img.shields.io/badge/⋆🐾°-ebc1c2?style=for-the-badge&labelColor=#836953color=#836953" alt="⋆🐾°" />
 </summary>
 
 <br>
