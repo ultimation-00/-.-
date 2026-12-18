@@ -7,7 +7,7 @@
 
 <td width="42%" align="center" valign="middle">
 
-<img width="750" alt="Character" src="https://github.com/user-attachments/assets/87e07300-8a65-450c-930f-cc50075b4f42" />
+
 
 </td>
 
