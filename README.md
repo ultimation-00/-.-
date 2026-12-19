@@ -18,7 +18,7 @@
 <details>
 <summary>
 
-<https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge">
+<https://img.shields.io/badge/BYIฅ^•ﻌ•^ฅ-#836953?style=for-the-badge">
 
 <br>
 
