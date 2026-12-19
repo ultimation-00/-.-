@@ -18,7 +18,7 @@
 <details>
 <summary>
 
-<https://img.shields.io/badge/%E2%8B%86%F0%9F%90%BE%C2%B0-%23836953
+<img src="https://img.shields.io/badge/ฅ^•ﻌ•^ฅ BYI-ebc1c2?style=for-the-badge&labelColor=bc1c2&color=EBC1C2" alt="" />
 
 <br>
 
