@@ -18,7 +18,7 @@
 <details>
 <summary>
 
-<img src="https://img.shields.io/badge/ฅ^•ﻌ•^ฅ-ebc1c2?style=for-the-badge&labelcolor=#836953&color=b08966" alt="ฅ^•ﻌ•^ฅ"/>
+<img src="https://img.shields.io/badge/build-passing-#836953?style=for-the-badge
 
 <br>
 
